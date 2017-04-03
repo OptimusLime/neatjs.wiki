@@ -1,0 +1,1 @@
+Welcome to the neatjs wiki! If you want a newer Javascript library that offers evolution of neural networks with the NEAT algorithm, check out [this repository](https://github.com/wagenaartje/neataptic).
